@@ -54,6 +54,8 @@ namespace TabletDriverFilters.Hawku
             }
         }
 
+        protected override bool FilterState(IDeviceReport value) => true;
+
         public Vector3 Filter(Vector3 point)
         {
             var timeDelta = DateTime.Now - this.lastFilterTime;
